@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de Confidentialité — AURA</title>
+  <meta name="description" content="Politique de confidentialité de l'application AURA." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --void:  #080810;
+      --panel: #0f0f1e;
+      --rim:   rgba(255,255,255,0.08);
+      --a1:    #9B6DFF;
+      --a2:    #FF6B9D;
+      --txt:   #F0EEF8;
+      --muted: rgba(240,238,248,0.55);
+      --faint: rgba(240,238,248,0.2);
+    }
+
+    body {
+      background: var(--void);
+      color: var(--txt);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    /* NAV */
+    nav {
+      background: rgba(8,8,16,0.9);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--rim);
+      padding: 0 24px;
+    }
+    .nav-inner {
+      max-width: 800px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 64px;
+    }
+    .nav-logo {
+      display: flex; align-items: center; gap: 10px; text-decoration: none;
+    }
+    .nav-logo-mark {
+      width: 32px; height: 32px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--a1), var(--a2));
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Cormorant Garamond', serif; font-size: 18px; color: #fff;
+    }
+    .nav-logo-text {
+      font-family: 'Cormorant Garamond', serif; font-size: 20px;
+      letter-spacing: 4px; color: var(--txt);
+    }
+    .nav-back {
+      font-size: 14px; color: var(--muted); text-decoration: none;
+      transition: color .2s;
+    }
+    .nav-back:hover { color: var(--a1); }
+
+    /* CONTENT */
+    .wrapper {
+      max-width: 800px; margin: 0 auto;
+      padding: 80px 24px 120px;
+    }
+
+    .page-tag {
+      display: inline-block;
+      font-size: 11px; font-weight: 600; letter-spacing: 2px;
+      text-transform: uppercase; color: var(--a1);
+      margin-bottom: 16px;
+    }
+    .page-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 400; line-height: 1.1;
+      margin-bottom: 12px;
+    }
+    .page-date {
+      font-size: 13px; color: var(--muted); margin-bottom: 64px;
+      padding-bottom: 32px; border-bottom: 1px solid var(--rim);
+    }
+
+    .intro-box {
+      background: rgba(155,109,255,0.07);
+      border: 1px solid rgba(155,109,255,0.18);
+      border-radius: 16px; padding: 24px 28px;
+      margin-bottom: 56px; font-size: 15px; color: var(--muted);
+      line-height: 1.7;
+    }
+
+    .article { margin-bottom: 56px; }
+    .article h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 26px; font-weight: 400;
+      color: var(--txt); margin-bottom: 20px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--rim);
+    }
+    .article p { color: var(--muted); margin-bottom: 16px; }
+    .article p:last-child { margin-bottom: 0; }
+    .article strong { color: var(--txt); font-weight: 600; }
+
+    .article ul {
+      list-style: none; display: flex; flex-direction: column; gap: 10px;
+      margin: 8px 0 16px;
+    }
+    .article ul li {
+      display: flex; align-items: flex-start; gap: 12px;
+      color: var(--muted); font-size: 15px; line-height: 1.6;
+    }
+    .article ul li::before {
+      content: '';
+      width: 6px; height: 6px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--a1), var(--a2));
+      flex-shrink: 0; margin-top: 8px;
+    }
+
+    .highlight-box {
+      background: var(--panel); border: 1px solid var(--rim);
+      border-radius: 12px; padding: 20px 24px;
+      margin: 20px 0; font-size: 14px; color: var(--muted);
+    }
+    .highlight-box strong { color: var(--a1); }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--panel); border: 1px solid var(--rim);
+      border-radius: 16px; overflow: hidden; margin-top: 20px;
+    }
+    .contact-row {
+      display: flex; align-items: center; gap: 16px;
+      padding: 20px 24px;
+    }
+    .contact-row + .contact-row { border-top: 1px solid var(--rim); }
+    .contact-icon { font-size: 20px; width: 28px; text-align: center; flex-shrink: 0; }
+    .contact-label { font-size: 12px; color: var(--muted); margin-bottom: 3px; }
+    .contact-value { font-size: 14px; font-weight: 500; color: var(--a1); text-decoration: none; }
+    .contact-value:hover { text-decoration: underline; }
+    .contact-value-txt { font-size: 14px; font-weight: 500; color: var(--txt); }
+
+    /* Footer */
+    .page-footer {
+      margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--rim);
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+    }
+    .footer-copy { font-size: 13px; color: var(--faint); }
+    .footer-link { font-size: 13px; color: var(--muted); text-decoration: none; }
+    .footer-link:hover { color: var(--a1); }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-mark">A</div>
+        <span class="nav-logo-text">AURA</span>
+      </a>
+      <a href="index.html" class="nav-back">← Retour au site</a>
+    </div>
+  </nav>
+
+  <div class="wrapper">
+
+    <div class="page-tag">Légal</div>
+    <h1 class="page-title">Politique de<br />Confidentialité</h1>
+    <div class="page-date">Dernière mise à jour : 20 mai 2026</div>
+
+    <div class="intro-box">
+      Chez AURA, la protection de vos données personnelles est une priorité. Cette politique explique de manière transparente quelles données nous collectons, pourquoi nous les collectons, et comment nous les protégeons. Nous nous engageons à ne jamais vendre vos données à des tiers.
+    </div>
+
+    <!-- 1 -->
+    <div class="article">
+      <h2>1. Qui sommes-nous ?</h2>
+      <p>AURA est une application mobile de réservation de prestations beauté et bien-être en Suisse, éditée par <strong>AURA App</strong>.</p>
+      <div class="highlight-box">
+        <strong>Contact :</strong> applicationaura191@gmail.com — Suisse 🇨🇭
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="article">
+      <h2>2. Données collectées</h2>
+      <p><strong>Données que vous nous fournissez directement :</strong></p>
+      <ul>
+        <li>Nom et prénom — lors de la création de votre compte</li>
+        <li>Adresse e-mail — pour l'authentification et les notifications</li>
+        <li>Informations de réservation — salon, prestation, date et heure</li>
+        <li>Avis et retours — si vous soumettez un feedback dans l'application</li>
+      </ul>
+      <p><strong>Données collectées automatiquement :</strong></p>
+      <ul>
+        <li>Données d'utilisation — pages consultées, actions effectuées (via Supabase Analytics)</li>
+        <li>Identifiant de l'appareil — pour le bon fonctionnement et la sécurité</li>
+        <li>Informations techniques — système d'exploitation, version de l'app</li>
+      </ul>
+      <p><strong>Données que nous ne collectons pas :</strong></p>
+      <ul>
+        <li>Nous ne collectons pas votre position GPS</li>
+        <li>Nous ne collectons pas vos données bancaires complètes (traitées par des prestataires tiers certifiés PCI DSS)</li>
+        <li>Nous ne collectons pas de données biométriques</li>
+      </ul>
+    </div>
+
+    <!-- 3 -->
+    <div class="article">
+      <h2>3. Utilisation de vos données</h2>
+      <p>Vos données sont utilisées exclusivement aux fins suivantes :</p>
+      <ul>
+        <li>Créer et gérer votre compte utilisateur</li>
+        <li>Confirmer, suivre et gérer vos réservations</li>
+        <li>Envoyer des notifications liées à vos rendez-vous (rappels, confirmations)</li>
+        <li>Améliorer l'application grâce à vos retours et données d'utilisation anonymisées</li>
+        <li>Vous contacter en cas de problème avec une réservation</li>
+        <li>Respecter nos obligations légales et réglementaires</li>
+      </ul>
+    </div>
+
+    <!-- 4 -->
+    <div class="article">
+      <h2>4. Partage de vos données</h2>
+      <p>Vos données ne sont <strong>jamais vendues</strong>. Elles peuvent être partagées uniquement dans les cas suivants :</p>
+      <ul>
+        <li><strong>Les salons réservés</strong> — votre nom et les détails du RDV leur sont transmis pour confirmer votre rendez-vous</li>
+        <li><strong>Supabase</strong> — notre fournisseur d'infrastructure cloud (hébergement sécurisé, conforme RGPD, serveurs en Europe)</li>
+        <li><strong>Les autorités compétentes</strong> — uniquement si la loi suisse ou européenne l'exige expressément</li>
+      </ul>
+    </div>
+
+    <!-- 5 -->
+    <div class="article">
+      <h2>5. Conservation de vos données</h2>
+      <p>Vos données personnelles sont conservées aussi longtemps que votre compte est actif sur AURA.</p>
+      <p>En cas de <strong>suppression de votre compte</strong>, l'ensemble de vos données personnelles est effacé de nos serveurs dans un délai maximum de <strong>30 jours</strong>. Certaines données peuvent être conservées plus longtemps si la loi l'exige (données comptables, etc.).</p>
+    </div>
+
+    <!-- 6 -->
+    <div class="article">
+      <h2>6. Vos droits</h2>
+      <p>Conformément au <strong>Règlement Général sur la Protection des Données (RGPD)</strong> et à la <strong>Loi fédérale suisse sur la Protection des Données (LPD)</strong>, vous disposez des droits suivants :</p>
+      <ul>
+        <li><strong>Droit d'accès</strong> — consulter l'ensemble des données que nous détenons sur vous</li>
+        <li><strong>Droit de rectification</strong> — corriger des informations inexactes ou incomplètes</li>
+        <li><strong>Droit à l'effacement</strong> — demander la suppression de votre compte et de vos données personnelles</li>
+        <li><strong>Droit à la portabilité</strong> — recevoir vos données dans un format lisible et structuré</li>
+        <li><strong>Droit d'opposition</strong> — vous opposer à certains traitements de vos données</li>
+        <li><strong>Droit de retrait du consentement</strong> — retirer votre consentement à tout moment</li>
+      </ul>
+      <p>Pour exercer ces droits, contactez-nous par e-mail. Nous répondons dans un délai de <strong>30 jours</strong>.</p>
+    </div>
+
+    <!-- 7 -->
+    <div class="article">
+      <h2>7. Sécurité</h2>
+      <p>Nous mettons en œuvre des mesures techniques et organisationnelles appropriées pour protéger vos données contre tout accès non autorisé, perte ou divulgation :</p>
+      <ul>
+        <li>Chiffrement de toutes les communications via <strong>HTTPS / TLS</strong></li>
+        <li>Authentification sécurisée et mots de passe hachés via <strong>Supabase Auth</strong></li>
+        <li>Accès aux données restreint aux personnes habilitées</li>
+        <li>Infrastructure hébergée sur des serveurs sécurisés en Europe</li>
+        <li>Politiques d'accès aux données (Row Level Security) appliquées au niveau de la base de données</li>
+      </ul>
+    </div>
+
+    <!-- 8 -->
+    <div class="article">
+      <h2>8. Cookies et technologies similaires</h2>
+      <p>L'application AURA est une application mobile native — elle n'utilise pas de cookies au sens traditionnel du terme. Nous utilisons des <strong>identifiants de session sécurisés</strong> stockés localement sur votre appareil pour maintenir votre connexion.</p>
+    </div>
+
+    <!-- 9 -->
+    <div class="article">
+      <h2>9. Mineurs</h2>
+      <p>L'application AURA est destinée aux personnes âgées de <strong>16 ans et plus</strong>. Nous ne collectons pas sciemment de données relatives à des enfants de moins de 16 ans. Si vous pensez qu'un mineur nous a fourni des données personnelles, contactez-nous immédiatement.</p>
+    </div>
+
+    <!-- 10 -->
+    <div class="article">
+      <h2>10. Modifications de cette politique</h2>
+      <p>Nous pouvons mettre à jour cette politique de confidentialité à tout moment pour refléter les évolutions de nos pratiques ou de la réglementation. En cas de modification significative, vous serez notifié dans l'application au moins <strong>7 jours avant</strong> l'entrée en vigueur des changements.</p>
+      <p>La date de la dernière mise à jour est toujours indiquée en haut de cette page.</p>
+    </div>
+
+    <!-- 11 -->
+    <div class="article">
+      <h2>11. Nous contacter</h2>
+      <p>Pour toute question relative à la protection de vos données personnelles ou pour exercer vos droits :</p>
+      <div class="contact-card">
+        <div class="contact-row">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-label">E-mail</div>
+            <a href="mailto:applicationaura191@gmail.com" class="contact-value">applicationaura191@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">⏱</div>
+          <div>
+            <div class="contact-label">Délai de réponse</div>
+            <div class="contact-value-txt">Sous 30 jours (généralement sous 48h ouvrées)</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">🌍</div>
+          <div>
+            <div class="contact-label">Localisation</div>
+            <div class="contact-value-txt">Suisse 🇨🇭</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="page-footer">
+      <div class="footer-copy">© 2026 AURA App · Tous droits réservés</div>
+      <a href="index.html" class="footer-link">← Retour au site</a>
+    </div>
+
+  </div>
+
+</body>
+</html>
